@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+*.ipynb
+
+# Data files (too large for git)
+data/*.csv
+data/*.parquet
+data/*.pkl
+*.csv
+*.parquet
+
+# Model files (can be regenerated)
+models/**/*.pkl
+models/**/*.pth
+models/**/*.h5
+models/**/*.joblib
+
+# Keep model structure and config
+!models/v14/.gitkeep
+!models/**/*.json
+!models/**/*.yaml
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# Environment
+.env
+.env.local
+
+# Temporary files
+*.tmp
+*.bak
+*.cache

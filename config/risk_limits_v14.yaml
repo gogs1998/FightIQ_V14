@@ -1,0 +1,14 @@
+# FightIQ V14 Risk Limits Configuration
+
+# Position Sizing
+max_position_size: 0.05      # Max 5% of bankroll per bet
+min_bet_size: 0.10           # Minimum $0.10 bet
+kelly_fraction: 0.125        # 1/8 Kelly (conservative)
+
+# Drawdown Limits
+max_daily_loss: 0.10         # Pause if lose 10% in one day
+max_total_drawdown: 0.25     # Pause if drawdown exceeds 25%
+
+# Stop-Loss Rules
+consecutive_losses: 3        # Pause after 3 losses in a row
+pause_after_losses: true     # Enable auto-pause
